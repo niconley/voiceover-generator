@@ -40,9 +40,9 @@
                         <div class="preview-setting">
                             <label for="previewModel"><strong>Model</strong></label>
                             <select id="previewModel">
+                                <option value="eleven_v4" selected>V4 (Newest)</option>
                                 <option value="eleven_multilingual_v2">V2 Multilingual</option>
                                 <option value="eleven_v3">V3 (Expressive)</option>
-                                <option value="eleven_v4">V4 (Newest)</option>
                                 <option value="eleven_turbo_v2_5">Turbo V2.5</option>
                             </select>
                         </div>
@@ -72,13 +72,13 @@
                 <div class="model-selector">
                     <label for="modelSelect"><strong>ElevenLabs Model:</strong></label>
                     <select id="modelSelect" onchange="updateModelInfo()">
-                        <option value="eleven_multilingual_v2" selected>V2 Multilingual (Stable, Predictable)</option>
+                        <option value="eleven_v4" selected>V4 (Newest, Audio Tags)</option>
+                        <option value="eleven_multilingual_v2">V2 Multilingual (Stable, Predictable)</option>
                         <option value="eleven_v3">V3 (Expressive, Audio Tags)</option>
-                        <option value="eleven_v4">V4 (Newest, Audio Tags)</option>
                         <option value="eleven_turbo_v2_5">Turbo V2.5 (Fast)</option>
                     </select>
                     <div class="model-info" id="modelInfo">
-                        <p><strong>V2 Multilingual:</strong> Most stable and predictable output. Best for consistent commercial voiceovers.</p>
+                        <p><strong>V4:</strong> ElevenLabs' newest model. Most natural delivery, 90+ languages, and audio tags ([excited], [whispers], [pause]) that it follows more reliably than V3. Use [pause] for breaks; SSML &lt;break&gt; tags are not supported.</p>
                     </div>
                     <p class="template-link">
                         <a href="#" id="templateLink" onclick="downloadTemplate()">Download CSV Template</a> for selected model
@@ -137,7 +137,7 @@
 
     <script>
         let batchId = null;
-        let selectedModel = 'eleven_multilingual_v2';
+        let selectedModel = 'eleven_v4';
 
         // Model info descriptions
         const modelInfo = {

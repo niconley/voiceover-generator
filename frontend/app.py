@@ -187,10 +187,10 @@ def logout():
 
 
 def resolve_model(model):
-    """Return model if it's one we support, otherwise the V2 Multilingual default."""
+    """Return model if it's one we support, otherwise the default (V4)."""
     if model in Config.SUPPORTED_MODELS:
         return model
-    return Config.ELEVENLABS_MULTILINGUAL_MODEL
+    return Config.ELEVENLABS_DEFAULT_MODEL
 
 
 @app.route('/')

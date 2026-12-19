@@ -100,9 +100,9 @@ file names never overwrite each other.
 
 | Model | ID | Notes |
 |-------|----|-------|
-| V2 Multilingual | `eleven_multilingual_v2` | Default. Most stable and predictable. |
+| V2 Multilingual | `eleven_multilingual_v2` | Most stable and predictable. |
 | V3 | `eleven_v3` | Expressive, audio tags. Stability snaps to 0.0 / 0.5 / 1.0. |
-| V4 | `eleven_v4` | Newest. Audio tags, 90+ languages, full 0.0-1.0 stability range. |
+| V4 | `eleven_v4` | Default. Newest. Audio tags, 90+ languages, full 0.0-1.0 stability range. |
 | Turbo V2.5 | `eleven_turbo_v2_5` | Fastest generation. |
 
 ## Audio Tags (V3 and V4)
