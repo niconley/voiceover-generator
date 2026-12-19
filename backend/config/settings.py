@@ -35,7 +35,7 @@ class Config:
 
     # ==================== API Settings ====================
     ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY")
-    ELEVENLABS_DEFAULT_MODEL = "eleven_v3"  # V3: Most expressive model with audio tags
+    ELEVENLABS_DEFAULT_MODEL = "eleven_v4"  # V4: newest model, default for the whole app
 
     # Alternative models
     ELEVENLABS_TURBO_MODEL = "eleven_turbo_v2_5"  # Faster, less expressive
